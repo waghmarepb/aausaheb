@@ -16,11 +16,11 @@ between Marathi, Hindi, and at times English, always rooted in the
 heart.`,
   },
   about: {
-    mr: `हा संग्रह पन्नास कवितांचा आहे — प्रार्थनेपासून
+    mr: `हा संग्रह एकावन्न कवितांचा आहे — प्रार्थनेपासून
 बाळगीत, गुरुवंदने, स्नेह, प्रेम, मन:संवाद आणि इतर अनेक
 विषयांवर. प्रत्येक रचना एखाद्या क्षणाची, एखाद्या भावनेची
 किंवा एखाद्या आठवणीची साक्ष देते.`,
-    en: `This collection brings together fifty poems — from
+    en: `This collection brings together fifty-one poems — from
 prayer and lullabies to tributes, love, inner dialogue, and more.
 Each piece holds a moment, a mood, or a memory worth returning to.`,
   },
@@ -37,7 +37,7 @@ Each piece holds a moment, a mood, or a memory worth returning to.`,
     en: "Where feeling overflows, poetry begins.",
   },
   stats: {
-    poems: 50,
+    poems: 51,
     languages: ["मराठी", "हिंदी", "English"],
   },
 };
